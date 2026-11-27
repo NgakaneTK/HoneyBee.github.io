@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Honeybee Foodzone | Casual food in eMalahleni</title>
+  <meta name="description" content="Honeybee Foodzone in eMalahleni serves modern, traditional and African meals. Dine in, take out or get it delivered.">
+  <link rel="icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#top" class="brand"><img src="logo.jpg" alt="" width="44" height="44"><span>Honeybee Foodzone</span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  <nav id="links" class="links">
+    <a href="#menu">Menu</a>
+    <a href="#order">Order</a>
+    <a href="#visit">Visit</a>
+    <a href="#contact" class="btn btn-dark small">Call us</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p id="open-status" class="status" aria-live="polite">Checking opening hours</p>
+      <h1>Good food,<br>made fresh in eMalahleni.</h1>
+      <p class="lead">Modern, traditional and African meals in a relaxed spot next to Saveways Shopping Centre. Eat in, take out or have it delivered.</p>
+      <div class="actions">
+        <a href="#menu" class="btn btn-dark">See the menu</a>
+        <a href="#order" class="btn btn-light">How to order</a>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="logo.jpg" alt="Honeybee Foodzone logo: a bee wearing a chef's hat holding a fork and knife" width="420" height="420">
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Highlights">
+    <p>Breakfast</p><p>Kota</p><p>Stews and grills</p><p>Wings</p><p>Salads</p><p>Catering</p>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="head">
+      <h2>What we're serving</h2>
+      <p>Prices start from the amounts below and can change. Ask us for today's full list.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab active" role="tab" aria-selected="true" data-filter="all">All</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="kota">Kota</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="meals">Meals</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="grills">Grills and wings</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="more">Breakfast and more</button>
+    </div>
+    <ul class="menu-grid">
+      <li class="item" data-cat="kota"><div><h3>Budget Kota</h3><p>Our everyday kota, filled and ready to go.</p></div><span class="price">from R60</span></li>
+      <li class="item" data-cat="kota"><div><h3>Riblet Kota Meal</h3><p>Kota with riblets as a full meal.</p></div><span class="price">from R145</span></li>
+      <li class="item" data-cat="meals"><div><h3>Soup Meal</h3><p>A warm, filling bowl served as a meal.</p></div><span class="price">from R128</span></li>
+      <li class="item" data-cat="meals"><div><h3>Beef Stew</h3><p>Slow-cooked beef stew, traditional style.</p></div><span class="price">from R155</span></li>
+      <li class="item" data-cat="meals"><div><h3>Savoury rice and pasta</h3><p>Hearty sides and mains.</p></div><span class="price ask">Ask for price</span></li>
+      <li class="item" data-cat="grills"><div><h3>Club Steak and Wors</h3><p>Grilled steak with wors.</p></div><span class="price">from R220</span></li>
+      <li class="item" data-cat="grills"><div><h3>Spicy Wings, Wors and Steak</h3><p>The big grill plate. Bring an appetite.</p></div><span class="price">from R280</span></li>
+      <li class="item" data-cat="more"><div><h3>Breakfast</h3><p>Start the day with us.</p></div><span class="price ask">Ask for price</span></li>
+      <li class="item" data-cat="more"><div><h3>Salads</h3><p>Fresh and light.</p></div><span class="price ask">Ask for price</span></li>
+      <li class="item" data-cat="more"><div><h3>Catering</h3><p>Food for events, offices and gatherings.</p></div><span class="price ask">Get a quote</span></li>
+    </ul>
+  </section>
+
+  <section class="section alt" id="order">
+    <div class="head">
+      <h2>Three ways to eat</h2>
+      <p>Pick what suits your day.</p>
+    </div>
+    <div class="ways">
+      <article><h3>Dine in</h3><p>Sit down at 29 Woltemade St and eat while it's hot.</p></article>
+      <article><h3>Take out</h3><p>Call ahead, then collect your order at the counter.</p></article>
+      <article><h3>Delivery</h3><p>Ask us about delivery to your area. Message us on WhatsApp to place an order.</p></article>
+    </div>
+    <div class="actions center">
+      <a class="btn btn-dark" id="wa-btn" href="https://wa.me/27796713960?text=Hi%20Honeybee%20Foodzone%2C%20I%27d%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <a class="btn btn-light" href="tel:+27796713960">Call 079 671 3960</a>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="visit">
+      <div>
+        <h2>Find us</h2>
+        <address>
+          29 Woltemade St, eMalahleni, 1034<br>
+          Next to Saveways Shopping Centre, opposite Waterworx
+        </address>
+        <a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Honeybee+Foodzone+29+Woltemade+St+eMalahleni">Get directions</a>
+      </div>
+      <div class="hours-card">
+        <h3>Opening hours</h3>
+        <table id="hours">
+          <tr data-days="1,2,3,4"><td>Monday to Thursday</td><td>09:00 to 18:00</td></tr>
+          <tr data-days="5"><td>Friday</td><td>09:00 to 19:00</td></tr>
+          <tr data-days="6,0"><td>Saturday and Sunday</td><td>09:00 to 17:00</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <img src="logo.jpg" alt="" width="56" height="56">
+      <p>Honeybee Foodzone<br><span>Modern, traditional and African meals.</span></p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p><a href="tel:+27796713960">+27 79 671 3960</a><br><a href="tel:+27766496428">+27 76 649 6428</a></p>
+      <h3> Made by:</h3>
+      <p>Tumiso Kevon Ngakane (0658065649)</p>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <!-- Replace the link below with the restaurant's exact Instagram page URL -->
+      <p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram for daily specials</a></p>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Honeybee Foodzone. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
